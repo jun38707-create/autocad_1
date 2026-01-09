@@ -1,6 +1,6 @@
-# Git Installation Test File
+# Git 설치 테스트 파일
 
-This file is created to verify that Git is installed and working correctly.
-If you can see this file in the remote repository, the upload was successful.
+이 파일은 Git이 설치되어 정상적으로 작동하는지 확인하기 위해 생성되었습니다.
+원격 저장소에서 이 파일이 보인다면 업로드가 성공한 것입니다.
 
-Date: 2026-01-09
+날짜: 2026-01-09
